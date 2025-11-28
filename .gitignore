@@ -1,0 +1,26 @@
+# Git 白名单模拟（Blacklisting everything）
+
+# 忽略当前目录下所有文件和文件夹
+*
+*/
+
+# 解除.gitignore
+!.gitignore
+
+# 白名单
+
+# ghostty 配置
+!ghostty/
+!ghostty/**
+
+# niri 配置
+!niri/
+!niri/**
+
+# kitty 配置
+!kitty/
+!kitty/**
+
+# nvim 配置
+!nvim/
+!nvim/**

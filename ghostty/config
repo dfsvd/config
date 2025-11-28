@@ -1,0 +1,42 @@
+# ===
+# === 基本设置
+# ===
+
+# 英文字体(可以使用 CLI 生成有效值列表:ghostty +list-fonts)
+font-family = "ComicShannsMono Nerd Font"
+# 中文字体
+font-family = "LXGW WenKai GB Screen"
+# 字体大小
+font-size = 14.6
+# 自动复制选中文本到系统剪切板
+copy-on-select = clipboard
+# 输入文本时隐藏鼠标
+mouse-hide-while-typing = true
+# 确认关闭窗口时不显示确认提示
+confirm-close-surface = false
+# 光标轨迹特0效相关文件
+custom-shader = "~/.config/ghostty/shaders/cursor_smear.glsl"
+# 默认shell
+shell-integration = zsh
+# 窗口装饰偏好设置 none 无窗口 server 服务器 client 客户端
+window-decoration = server
+
+background-opacity = 0.6
+
+# === 主题
+theme = "Nocturnal Winter"
+# ===
+# === 按键绑定
+# ===
+
+# ctrl+方向键分屏
+keybind = ctrl+up=new_split:up
+keybind = ctrl+down=new_split:down
+keybind = ctrl+left=new_split:left
+keybind = ctrl+right=new_split:right
+
+# ctrl+shift+方向键 分屏之间切换焦点。
+keybind = ctrl+shift+up=goto_split:up
+keybind = ctrl+shift+down=goto_split:down
+keybind = ctrl+shift+left=goto_split:left
+keybind = ctrl+shift+right=goto_split:right
